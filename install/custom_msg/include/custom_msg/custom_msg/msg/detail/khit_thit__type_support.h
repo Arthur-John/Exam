@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/custom_msg/rosidl_generator_c/custom_msg/msg/detail/khit_thit__type_support.h

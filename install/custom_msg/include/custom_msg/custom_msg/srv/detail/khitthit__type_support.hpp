@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/custom_msg/rosidl_generator_cpp/custom_msg/srv/detail/khitthit__type_support.hpp

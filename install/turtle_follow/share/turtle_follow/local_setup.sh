@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/turtle_follow/ament_cmake_environment_hooks/local_setup.sh

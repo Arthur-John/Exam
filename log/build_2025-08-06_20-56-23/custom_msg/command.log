@@ -1,0 +1,4 @@
+Invoking command in '/home/arthur/Desktop/exam_ws/build/custom_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arthur/Desktop/exam_ws/src/custom_msg -DCMAKE_INSTALL_PREFIX=/home/arthur/Desktop/exam_ws/install/custom_msg
+Invoked command in '/home/arthur/Desktop/exam_ws/build/custom_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arthur/Desktop/exam_ws/src/custom_msg -DCMAKE_INSTALL_PREFIX=/home/arthur/Desktop/exam_ws/install/custom_msg
+Invoking command in '/home/arthur/Desktop/exam_ws/build/custom_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/custom_msg -- -j8 -l8
+Invoked command in '/home/arthur/Desktop/exam_ws/build/custom_msg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/custom_msg -- -j8 -l8

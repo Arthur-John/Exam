@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/src/custom_msg/msg/Khitthit.msg

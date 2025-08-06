@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/custom_msg/rosidl_cmake/srv/Khitthit_Request.msg

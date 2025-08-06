@@ -1,0 +1,26 @@
+[0.019s] Invoking command in '/home/arthur/Desktop/exam_ws/build/turtle_follow': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/turtle_follow -- -j8 -l8
+[0.090s] [ 50%] Built target spawn
+[0.107s] [100%] Built target broad
+[0.141s] Invoked command in '/home/arthur/Desktop/exam_ws/build/turtle_follow' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/turtle_follow -- -j8 -l8
+[0.146s] Invoking command in '/home/arthur/Desktop/exam_ws/build/turtle_follow': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arthur/Desktop/exam_ws/build/turtle_follow
+[0.152s] -- Install configuration: ""
+[0.153s] -- Execute custom install script
+[0.153s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/lib/turtle_follow/spawn
+[0.155s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/lib/turtle_follow/broad
+[0.155s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/launch/turtle.launch.py
+[0.155s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/ament_index/resource_index/package_run_dependencies/turtle_follow
+[0.155s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/ament_index/resource_index/parent_prefix_path/turtle_follow
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/environment/ament_prefix_path.sh
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/environment/ament_prefix_path.dsv
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/environment/path.sh
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/environment/path.dsv
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/local_setup.bash
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/local_setup.sh
+[0.156s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/local_setup.zsh
+[0.157s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/local_setup.dsv
+[0.157s] -- Symlinking: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/package.dsv
+[0.167s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/ament_index/resource_index/packages/turtle_follow
+[0.168s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/cmake/turtle_followConfig.cmake
+[0.168s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/cmake/turtle_followConfig-version.cmake
+[0.168s] -- Up-to-date symlink: /home/arthur/Desktop/exam_ws/install/turtle_follow/share/turtle_follow/package.xml
+[0.194s] Invoked command in '/home/arthur/Desktop/exam_ws/build/turtle_follow' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arthur/Desktop/exam_ws/build/turtle_follow

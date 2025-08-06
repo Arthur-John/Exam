@@ -1,0 +1,14 @@
+[01m[K/home/arthur/Desktop/exam_ws/src/custom_msg/src/producer.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kcustom_msg/msg/KhitThit.hpp: No such file or directory
+    3 | #include [01;31m[K"custom_msg/msg/KhitThit.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/produce.dir/build.make:76: CMakeFiles/produce.dir/src/producer.cpp.o] Error 1
+[01m[K/home/arthur/Desktop/exam_ws/src/custom_msg/src/consumer.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kcustom_msg/msg/KhitThit.hpp: No such file or directory
+    4 | #include [01;31m[K"custom_msg/msg/KhitThit.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[1]: *** [CMakeFiles/Makefile2:594: CMakeFiles/produce.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/consume.dir/build.make:76: CMakeFiles/consume.dir/src/consumer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:620: CMakeFiles/consume.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

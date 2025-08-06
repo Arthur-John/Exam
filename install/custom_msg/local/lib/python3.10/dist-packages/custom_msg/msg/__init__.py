@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/custom_msg/rosidl_generator_py/custom_msg/msg/__init__.py

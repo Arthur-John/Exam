@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/custom_msg/rosidl_typesupport_fastrtps_c/custom_msg/srv/detail/khitthit__rosidl_typesupport_fastrtps_c.h

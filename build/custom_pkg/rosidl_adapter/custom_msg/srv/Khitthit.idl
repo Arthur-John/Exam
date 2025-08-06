@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from custom_msg/srv/Khitthit.srv
+// generated code does not contain a copyright notice
+
+
+module custom_msg {
+  module srv {
+    struct Khitthit_Request {
+      int64 a;
+
+      double b;
+
+      string c;
+    };
+    struct Khitthit_Response {
+      int64 sum;
+    };
+  };
+};

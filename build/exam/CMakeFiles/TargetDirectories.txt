@@ -1,0 +1,14 @@
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/uninstall.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/exam_uninstall.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/talker.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/listener.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/server.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/client.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/square_node.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/test.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/edit_cache.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/rebuild_cache.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/list_install_components.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/install.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/install/local.dir
+/home/arthur/Desktop/exam_ws/build/exam/CMakeFiles/install/strip.dir

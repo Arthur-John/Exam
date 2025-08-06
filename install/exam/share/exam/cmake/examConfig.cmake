@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/exam/ament_cmake_core/examConfig.cmake

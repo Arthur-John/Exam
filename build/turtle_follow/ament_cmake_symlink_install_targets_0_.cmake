@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/arthur/Desktop/exam_ws/build/turtle_follow/spawn" "/home/arthur/Desktop/exam_ws/build/turtle_follow/broad" "TARGETS" "spawn" "broad" "DESTINATION" "lib/turtle_follow")

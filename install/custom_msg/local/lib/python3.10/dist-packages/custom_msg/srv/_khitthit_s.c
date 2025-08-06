@@ -1,0 +1,1 @@
+/home/arthur/Desktop/exam_ws/build/custom_msg/rosidl_generator_py/custom_msg/srv/_khitthit_s.c

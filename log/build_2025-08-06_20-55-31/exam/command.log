@@ -1,0 +1,3 @@
+Invoking command in '/home/arthur/Desktop/exam_ws/build/exam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arthur/Desktop/exam_ws/src/exam -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arthur/Desktop/exam_ws/install/exam
+Invoked command in '/home/arthur/Desktop/exam_ws/build/exam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arthur/Desktop/exam_ws/src/exam -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arthur/Desktop/exam_ws/install/exam
+Invoking command in '/home/arthur/Desktop/exam_ws/build/exam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/exam -- -j8 -l8

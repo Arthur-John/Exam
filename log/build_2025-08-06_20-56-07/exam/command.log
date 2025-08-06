@@ -1,0 +1,6 @@
+Invoking command in '/home/arthur/Desktop/exam_ws/build/exam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arthur/Desktop/exam_ws/src/exam -DCMAKE_INSTALL_PREFIX=/home/arthur/Desktop/exam_ws/install/exam
+Invoked command in '/home/arthur/Desktop/exam_ws/build/exam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arthur/Desktop/exam_ws/src/exam -DCMAKE_INSTALL_PREFIX=/home/arthur/Desktop/exam_ws/install/exam
+Invoking command in '/home/arthur/Desktop/exam_ws/build/exam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/exam -- -j8 -l8
+Invoked command in '/home/arthur/Desktop/exam_ws/build/exam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arthur/Desktop/exam_ws/build/exam -- -j8 -l8
+Invoking command in '/home/arthur/Desktop/exam_ws/build/exam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arthur/Desktop/exam_ws/build/exam
+Invoked command in '/home/arthur/Desktop/exam_ws/build/exam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arthur/Desktop/exam_ws/build/exam
